@@ -17,5 +17,11 @@ SQLite, SQL (SELECT, WHERE, ORDER BY, GROUP BY, AVG)
 - life_expectancy.csv: the dataset
 - queries.sql: all queries
 
+## Findings
+- In 2024, Jordan had the highest life expectancy (77.98 years), followed by Tunisia (76.71), Morocco (75.49) and Egypt (71.81).
+- Egypt's life expectancy increased from 67.33 years in 2000 to 71.81 years in 2024.
+- Egypt's life expectancy dropped to 68.98 in 2021, after 69.79 in 2020.
+
+
 ## Author
 Wessam Hegazy
